@@ -1,0 +1,65 @@
+# Android Studio / Gradle
+.gradle
+/build
+**/build
+/.idea
+*.iml
+
+# Local configuration
+local.properties
+
+# Build outputs
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+
+# Generated files
+/captures/
+/.cxx/
+.externalNativeBuild/
+out/
+bin/
+gen/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+
+# Kotlin
+*.kotlin_module
+
+# NDK
+obj/
+
+# JetBrains
+/.idea/
+/.idea/*
+
+# Ignore Android studio profiler output
+/profiles/
+
+# Misc
+navigation/
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
