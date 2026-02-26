@@ -53,9 +53,16 @@ dependencies {
     implementation(libs.androidx.compose.ui.graphics)
     implementation(libs.androidx.compose.ui.tooling.preview)
     implementation(libs.androidx.compose.material3)
+    testImplementation(libs.junit.junit)
+    testImplementation(libs.junit.junit)
 
     debugImplementation(libs.androidx.compose.ui.tooling)
     debugImplementation(libs.androidx.compose.ui.test.manifest)
+
+    // Unit / instrumentation tests
+    testImplementation("junit:junit:4.13.2")
+    androidTestImplementation("androidx.test.ext:junit:1.1.5")
+    androidTestImplementation("androidx.test.espresso:espresso-core:3.5.1")
 
     implementation("com.google.android.gms:play-services-ads:24.9.0")
     implementation("androidx.datastore:datastore-preferences:1.1.1")
@@ -68,4 +75,5 @@ dependencies {
 
     // (Recomendado) Analytics para que Firebase “amarre” bien
     implementation("com.google.firebase:firebase-analytics-ktx")
+    testImplementation(kotlin("test"))
 }
